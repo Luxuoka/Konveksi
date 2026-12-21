@@ -192,8 +192,8 @@ DB_PASSWORD=
 Database awal sengaja dibiarkan **kosong dari data transaksi/master bisnis** dan hanya mengisi data sistem esensial:
 
 - **Akun Super Admin Default**
-  - Email: `admin@konveksi.local`
-  - Password: `password`
+  - Email: `admin@konveksi`
+  - Password: `admin123`
 - **5 Role Bawaan** (`database/seeders/DatabaseSeeder.php`)
   1. `Super Admin` (`super-admin`) — akses penuh ke seluruh modul & pengaturan.
   2. `Admin Sales` (`sales`) — kelola sales & kalender; lihat dasbor, master, produksi, gudang, packing, pengiriman, laporan.
